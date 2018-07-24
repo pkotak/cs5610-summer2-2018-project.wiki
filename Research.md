@@ -30,3 +30,17 @@ GitHub API is a freely available API which contains ample data related to develo
 Meetup API and Eventbrite API contains data regarding meetups held in a certain locality.
 
 <hr>
+
+# Travel World
+
+### Problem Statement 
+Current products give a lot of information about Touristy spots and famous places to visit but organizing a trip in the same application is not available. This project aims to get everything under one roof.
+
+### Target Audience
+People who are passionate about travelling and want to self-organize trips.
+
+### Proposed Solution
+This project is an attempt towards building a system that helps users learn, discover and review places they have been to or planning to go. A plethora of information can be found on various websites, our system aims to give users the ability to save their trips plan on deciding holiday destinations recommendations by verified reviewers.
+
+### Data Sources
+Google places is a free API which will give plenty of information about places to visit, photos and authentic reviews. 
