@@ -1,2 +1,2 @@
 # UML diagram
-![](https://drive.google.com/open?id=1sE-lvPhLSlnmK5HHkyW9Nj_JZWX11cEH)
+![](https://drive.google.com/file/d/1sE-lvPhLSlnmK5HHkyW9Nj_JZWX11cEH/view?usp=sharing)
