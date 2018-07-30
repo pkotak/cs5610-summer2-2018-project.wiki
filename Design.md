@@ -15,7 +15,7 @@ We would be working on a social network for movie buffs for our final project fo
 	2. Movie critic
 		* A movie critic can post a review on a movie, that would be visible on his feed, on his followers feed and the movies page.
 	3. Actor
-		* An actor can be reached from clicking links mentioned in the movie page.
+		* An actor can be reached by clicking links mentioned in the movie page.
 		* They can promote their movies by posting information related to their events on their feed.
 		* This would also be visible on feeds of all users following this actor.
 	
@@ -23,33 +23,33 @@ We would be working on a social network for movie buffs for our final project fo
     1. TMDb for movies.
 	2. New York Times API/ Twitter API for news related to particular movies.
 	
-  * Home page		
+  * Homepage		
 	* This would be the landing page of our project.
 	* It would be different for regular user, critic and actor.
 	
   * Login / Register
-    * Login/Register Functionality would be added that allow users to register and login. 
-    * Anonymous users would also be able to use the webapp without the need to login in. They could search movies, lookup movies of different genres/times/ratings etc. based on different filters. They can also view actors or critics or search other users.
-	* To view specific information and access the social network features a user has to login.
+    * Login/Register Functionality would be added that allows users to register and login. 
+    * Anonymous users would also be able to use the web app without the need to login in. They could search movies, lookup movies of different genres/times/ratings etc. based on different filters. They can also view actors or critics or search other users.
+	* To view specific information and access the social network features a user has to log in.
     * He/She would be able to login with credentials from third parties such as Google and Facebook.
 	
   * Profile
     * Profile of the different user roles would look different according to the features. 
 	* It would allow them to edit their personal information and navigate to objects related to the user.
-	* Every user would be able to view a feed showing information relevant to them. (Regular user can view followed users' liked movies and critics' reviews on movies; every user can view news articles regarding latest movies or movies they liked/reviewed or acted in. 	
+	* Every user would be able to view a feed showing information relevant to them. (Regular user can view followed users' liked movies and critics' reviews on movies; every user can view news articles regarding the latest movies or movies they liked/reviewed or acted in.) 	
 	
   * Search / Search Results
-    * Allows users to search for movies. Search results would shown as a summarized list. 
+    * Allows users to search for movies. Search results would be shown as a summarized list. 
     * Clicking on a search result navigates to a details page for the movie. 
 	
   * Details Page
-    * Shows a detailed information related to the movie searched such as it's trailer, description, rating, and reviews by critics etc. 
+    * Shows a detailed information related to the movie searched such as its trailer, description, rating, and reviews by critics etc. 
     * Clicking on the critic that posted the review navigates to that critic's profile.
 	
   * Social Networking
     * Provides social networking features such as discovering other users, following other users, view other's likes/comments etc.
 	
   * User Admin 
-    * A user with admin credentials would be able to create, view, update, and remove all other users. 
+    * A user with admin credentials would be able to create, view, update and remove all other users. 
 	
 <hr>	
