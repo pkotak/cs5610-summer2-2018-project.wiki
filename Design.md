@@ -1,5 +1,5 @@
 ### UML diagram
-![](images/class_diagram.png)
+![](https://raw.githubusercontent.com/pkotak/cs5610-summer2-2018-project/master/Design/UML_class_diagram.png)
 
 ### Project Description
 
