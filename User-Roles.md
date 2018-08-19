@@ -11,6 +11,22 @@ you can search for movies and view upcoming movies in the carousel, popular movi
 * When you search for any movie, the grid will be populated using the search results.
 * Clicking the view button on the movie card in the grid, the carousel item, or the link in the now playing list will take you to the Movie details page.
 * Here you can view general information about the movie you clicked on. 
+
+# Project Admin User: admin/admin
+* Upon logging in, the admin can navigate to the admin panel from the navigation bar with admin specific pages.
+* Admin can see a list of all users. Update and delete them too. This is displayed as a table and each row has edit and delete buttons.
+* Admin has access to all the liked movies by any user, additionally the admin can remove any favorited movie by any user. This is available from the navigation bar. All movies are displayed as a list and have a delete button which will remove the movie from a user's favorite list.
+
+## Cardinalities and Enumerations
+#### Many-to-Many Relationship
+1. `Fan` to `Movie` (favorites)
+2. `Fan` to `Movie` (watchlist)
+3. `User` to `User` (fans can follow actors)
+
+#### One-to-Many Relationship
+1. `Critic` to `Review`
+2. `Movie` to `Review`
+3. `Movie` to `News`
 * Clicking on the Discover tab on the homepage, you'll be taken to the Discover Movies page where you can sort/filter movies by popularity/revenue and view. 
 * Clicking on the heart icon will make you mark it as favorite, Clicking on the watchlist icon on its right will make you to add it to your watchlist.
 * Fans can view the favorite movies and watchlist from his/her page. 
