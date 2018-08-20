@@ -52,3 +52,17 @@ After submission of the form, the login window appears. Again click on Registrat
 * You can also see all the Fans you are following, all the Fans you are followed by and all the Actors and Critics you are following.
 ***
 * Click on _Logout_ tab to continue as another user.
+
+### Actor
+* Click on _Registeration_ tab and register as an Actor by entering username and password and "Actor" user type. After logging in as an Actor, you will be navigated to your Actor Page which will show you a card allowing you to manage your events by clicking on the Manage events button.
+* Clicking on the Manage events button opens up a submission form below to add details for an event the Actor wants his followers to know about.
+* The Actor can enter the Event name, location, date and a description of the event. Clicking on the Create event button submits the form and you can see the submitted event rendered as a card below in the Your Promotional Events section.
+***
+> [USER VIEWS ALL DOMAIN OBJECTS RELATED TO USER]
+* In the Your Promotional Events section the Actor can edit or delete the events he has posted by clicking the edit or delete button respectively.
+* Clicking on the edit button rerenderes the card as a form which he/she can use to edit the details of the event and click the Update button to update the changes.
+***
+> [USER SEARCHES FOR A LIST OF DOMAIN OBJECTS THAT MATCH A CRITERIA]
+* Actor can also search for movies.
+***
+* Click on _Logout_ tab to continue as another user.
