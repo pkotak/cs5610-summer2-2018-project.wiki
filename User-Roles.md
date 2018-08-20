@@ -27,6 +27,10 @@ other user shown in the list. You can also click on buttons given to view any pr
 # Project Actor User: bob/bob
 * The actor like any fan can like and bookmark movies, actor has a special functionality of creating events which he will be performing at. This can be created from the profile page of the actor by clicking manage events. 
 
+# Project Critic User: charlie/charlie
+* A critic can post comments about a movie on the movie detail page.
+* The critic profile page will display all the comments a critic has posted about any movie till date.
+
 ## Cardinalities and Enumerations
 #### Many-to-Many Relationship
 1. `Fan` to `Movie` (favorites)
