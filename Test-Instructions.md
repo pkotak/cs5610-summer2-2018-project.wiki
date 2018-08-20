@@ -36,6 +36,10 @@ After submission of the form, the login window appears. Again click on Registrat
 * Navigate to the Discover Tab to like or bookmark a movie out of the ones out of the ones already loaded or you can search for any movie by title and then like or bookmark that movie.
 * When you are inside the _Search Actor_ page, you can follow any actor out of the ones already loaded or you can search for an actor by name and follow him/her.
 * Liking or bookmarking a movie adds the movie into the user's Favorite Movies list and Watchlist respectively which can be viewed when navigated to the My Page tab. The movies can be disliked or unwatched from the respective Favorite Movies and Watchlist cards.
+#### Many-to-Many relations:
+1. A fan can like many movies and a movie can be liked by many fans.
+2. A fan can watchlist many movies and a movie can be watchlisted by many fans.
+3. A fan can follow many actors or critics and a critic or actor can be followed by many fans.
 ***
 > [USER RELATED TO ANOTHER USER]
 * If you have multiple registered users as in your database, you will be able to see all of them, fans, critics and actors alike, in the _Explore_ tab next to the My Page tab and from there on, you can explore their content and follow them too.
