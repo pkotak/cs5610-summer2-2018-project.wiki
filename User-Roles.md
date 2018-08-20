@@ -11,6 +11,13 @@ you can search for movies and view upcoming movies in the carousel, popular movi
 * When you search for any movie, the grid will be populated using the search results.
 * Clicking the view button on the movie card in the grid, the carousel item, or the link in the now playing list will take you to the Movie details page.
 * Here you can view general information about the movie you clicked on. 
+* Clicking on the Discover tab on the homepage, you'll be taken to the Discover Movies page where you can sort/filter movies by popularity/revenue and view. 
+* Clicking on the heart icon will make you mark it as favorite, Clicking on the watchlist icon on its right will make you to add it to your watchlist.
+* Fans can view the favorite movies and watchlist from his/her page. 
+* Clicking on the Explore tab to see the list of all the registered users in the
+database. Initially, you will see Bob as an actor. You can follow Actor and any
+other user shown in the list. You can also click on buttons given to view any promotional events by the Actor.
+* Click on Logout tab to continue as another user.
 
 # Project Admin User: admin/admin
 * Upon logging in, the admin can navigate to the admin panel from the navigation bar with admin specific pages.
@@ -27,10 +34,3 @@ you can search for movies and view upcoming movies in the carousel, popular movi
 1. `Critic` to `Review`
 2. `Movie` to `Review`
 3. `Movie` to `News`
-* Clicking on the Discover tab on the homepage, you'll be taken to the Discover Movies page where you can sort/filter movies by popularity/revenue and view. 
-* Clicking on the heart icon will make you mark it as favorite, Clicking on the watchlist icon on its right will make you to add it to your watchlist.
-* Fans can view the favorite movies and watchlist from his/her page. 
-* Clicking on the Explore tab to see the list of all the registered users in the
-database. Initially, you will see Bob as an actor. You can follow Actor and any
-other user shown in the list. You can also click on buttons given to view any promotional events by the Actor.
-* Click on Logout tab to continue as another user.
