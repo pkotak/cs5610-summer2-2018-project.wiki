@@ -24,6 +24,9 @@ other user shown in the list. You can also click on buttons given to view any pr
 * Admin can see a list of all users. Update and delete them too. This is displayed as a table and each row has edit and delete buttons.
 * Admin has access to all the liked movies by any user, additionally the admin can remove any favorited movie by any user. This is available from the navigation bar. All movies are displayed as a list and have a delete button which will remove the movie from a user's favorite list.
 
+# Project Actor User: bob/bob
+* The actor like any fan can like and bookmark movies, actor has a special functionality of creating events which he will be performing at. This can be created from the profile page of the actor by clicking manage events. 
+
 ## Cardinalities and Enumerations
 #### Many-to-Many Relationship
 1. `Fan` to `Movie` (favorites)
