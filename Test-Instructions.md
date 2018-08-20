@@ -21,6 +21,34 @@ After submission of the form, the login window appears. Again click on Registrat
 * Movies which are playing in the cinema are listed in the column on the right side of the page.
 * The anonymous user can click on the View button to view more details about it including a link to the official website of the movie, its trailer, critic reviews posted on The Movie Network and some recommendations based on the movie details being viewed.
 * The anonymous user can click on the Discover tab on the navigation bar to view a list of movies by adding filters like popularity and revenue incurred either in ascending or descending order by selecting the options in the Sort By and Order drop-downs and clicking on the Go button.
-* If the anonymous user wants to either like, write a movie review, promote the movie by posting events related to it (in case of an actor), follow another user/actor or like/dislike any movie, he/she can navigate to the Login tab in the navigation bar and login as either Fan/Critic/Actor.
+* The anonymous user can click on the News tab on the navigation bar to view the top news related to the movie world. This news is rendered from the New York Times API. Clicking on the title of the news story takes the user to the detailed story in the New York Times Website.
+* Similarly, clicking on the Trending tab displays the trending topics from the world of entertainment.
+* Clicking on the external reviews tab displays the latest reviews posted on the New York Times.
+* If the anonymous user wants to either like, bookmark, write a movie review, promote the movie by posting events related to it (in case of an actor), follow another user/actor or like/dislike any movie, he/she can navigate to the Login tab in the navigation bar and login as either Fan/Critic/Actor.
 
 ### Fan
+* Click on _Registration_ tab and register as a fan by entering username and passwords and "Fan" user type. After registering as a Fan, you will be prompted to login with the credentials you used to register. After logging in you will get navigated to the Profile Page of the fan, with 6 cards having different functionalities. Initially, you might not see any results when you click on the view button of any card as the user data is empty. In order to view the data, the user has to play around and explore the website.
+***
+> [USER SEARCHES FOR A LIST OF DOMAIN OBJECTS THAT MATCH A CRITERIA]
+* Type a movie title and click on _Search_ button. The page will be loaded with the popular movies with keywords from the entered title.
+
+> [USER RELATED TO A DOMAIN OBJECT]
+* Navigate to the Discover Tab to like or bookmark a movie out of the ones out of the ones already loaded or you can search for any movie by title and then like or bookmark that movie.
+* When you are inside the _Search Actor_ page, you can follow any actor out of the ones already loaded or you can search for an actor by name and follow him/her.
+* Liking or bookmarking a movie adds the movie into the user's Favorite Movies list and Watchlist respectively which can be viewed when navigated to the My Page tab. The movies can be disliked or unwatched from the respective Favorite Movies and Watchlist cards.
+***
+> [USER RELATED TO ANOTHER USER]
+* If you have multiple registered users as in your database, you will be able to see all of them, fans, critics and actors alike, in the _Explore_ tab next to the My Page tab and from there on, you can explore their content and follow them too.
+***
+* You can go to the _My Page_ tab and click on any of the cards to see the above results reflected.
+***
+> [A USER VIEWS DETAILS OF A PARTICULAR DOMAIN OBJECT LISTED IN THE HOME/SEARCH RESULT]
+* Fan can click on the View button of a movie card in Home tab to see that particular movie's summary, its cast, trailer, critic reviews and some recommendations.
+***
+> [USER VIEWS ALL DOMAIN OBJECTS RELATED TO USER]
+* In each of them, you can revert the actions you took eg. you can unfollow another fan, an actor or a critic, or remove a liked or a bookmarked movie, etc.
+***
+> [A USER VIEWS ALL OTHER USERS RELATED TO THE USER]
+* You can also see all the Fans you are following, all the Fans you are followed by and all the Actors and Critics you are following.
+***
+* Click on _Logout_ tab to continue as another user.
