@@ -31,9 +31,9 @@ After submission of the form, the login window appears. Again click on Registrat
 ### Fan
 * Click on _Registration_ tab and register as a fan by entering username and passwords and "Fan" user type. After registering as a Fan, you will be prompted to login with the credentials you used to register. After logging in you will get navigated to the Profile Page of the fan, with cards having different functionalities. 
 Initially, you might not see any results when you click on the view button of any card as the user data is empty. In order to view the data, list of favorite movies:
-** Click on 'The Movie Network' logo which will bring us to the home page.
-** Then navigate to the Discover page from the navigation bar. Favorite and/or bookmark any number of movies. 
-** Now navigate back to 'alice's Page' and click on view favorites/bookmarks. The movies will show up.
+* Click on 'The Movie Network' logo which will bring us to the home page.
+* Then navigate to the Discover page from the navigation bar. Favorite and/or bookmark any number of movies. 
+* Now navigate back to 'alice's Page' and click on view favorites/bookmarks. The movies will show up.
 ***
 > [USER SEARCHES FOR A LIST OF DOMAIN OBJECTS THAT MATCH A CRITERIA]
 * Type a movie title and click on _Search_ button. The page will be loaded with the popular movies with keywords from the entered title.
