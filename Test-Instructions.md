@@ -88,7 +88,7 @@ Initially, you might not see any results when you click on the view button of an
 * Clicking on the Manage events button opens up the list of reviews written by the critic below.
 ***
 * The Critic can edit or delete the reviews written by him by clicking on the Edit or Delete button.
-* Clicking on the Edit button re-renders the card as a form which he/she can use to edit the title or review and click the Update button to update the changes.
+* Clicking on the Edit button re-renders the card as a form which he/she can use to re-enter a new title or a new review and click the Update button to update the changes or Cancel button to cancel the changes.
 ***
 > [USER SEARCHES FOR A LIST OF DOMAIN OBJECTS THAT MATCH A CRITERIA]
 * The critic can also search and view details of any movie by title on the Home or the Discover page.
