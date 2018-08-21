@@ -1,7 +1,7 @@
 # Test-Instructions
 
 * Open your browser and enter URL as: 
-> https://localhost:3000/
+> https://localhost:3000/ or https://the-movie-network.herokuapp.com
 This opens The Movie Network for you. Welcome!
 
 ## Create Users based on Roles
