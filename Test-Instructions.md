@@ -4,6 +4,10 @@
 > https://localhost:3000/ or https://the-movie-network.herokuapp.com
 This opens The Movie Network for you. Welcome!
 
+## API's used
+* TMDB - The Movie Data Base
+* NYT - New York Times
+
 ## Create Users based on Roles
 * Click on the Registration tab on the top right corner of the page. Create a user with user type 'Fan' (Role 1) by entering the username, password and leaving the Enter User Type drop-down with the default option.
 
